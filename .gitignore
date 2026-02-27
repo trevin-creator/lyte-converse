@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+context/conversations/
+context/event_logs/
+context/hub/
+*.bak
+.DS_Store
